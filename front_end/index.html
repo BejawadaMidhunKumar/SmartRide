@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartRide - Book Your Ride</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">🚖 SmartRide</div>
+
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="bookride.html">Book Ride</a></li>
+          <li><a href="#" onclick="viewRides()">Ride History</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-buttons">
+            <a href="login.html" class="btn login-btn">Login</a>
+            <a href="register.html" class="btn register-btn">Register</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-text">
+
+            <h1>
+                Book Your Ride <br>
+                Anytime,
+                <span>Anywhere</span>
+            </h1>
+
+            <p>
+                Fast, Safe and Affordable rides with professional drivers.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="bookride.html" class="hero-btn">Book a Ride</a>
+
+                <button
+                    type="button"
+                    class="hero-btn-outline"
+                    onclick="viewRides()">
+                    📋 View Rides
+                </button>
+            </div>
+
+            <!-- Ride History Output -->
+            <div id="result" style="margin-top:20px;"></div>
+
+            <div class="stats">
+
+                <div>
+                    <h2>5000+</h2>
+                    <p>Happy Customers</p>
+                </div>
+
+                <div>
+                    <h2>1000+</h2>
+                    <p>Drivers</p>
+                </div>
+
+                <div>
+                    <h2>24/7</h2>
+                    <p>Support</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+            <img src="https://cdn-icons-png.flaticon.com/512/744/744465.png" alt="Ride">
+        </div>
+
+    </section>
+
+    <!-- Features -->
+
+    <section class="features">
+
+        <div class="feature-card">
+            ⚡
+            <h3>Easy Booking</h3>
+            <p>Book your ride within seconds.</p>
+        </div>
+
+        <div class="feature-card">
+            💰
+            <h3>Affordable Price</h3>
+            <p>Best prices with no hidden charges.</p>
+        </div>
+
+        <div class="feature-card">
+            🛡
+            <h3>Safe Journey</h3>
+            <p>Verified drivers and secure rides.</p>
+        </div>
+
+        <div class="feature-card">
+            📍
+            <h3>Live Tracking</h3>
+            <p>Track your ride in real time.</p>
+        </div>
+
+    </section>
+
+    <!-- Vehicle Section -->
+
+    <section class="vehicles">
+
+        <h2>Choose Your Ride</h2>
+
+        <div class="vehicle-container">
+
+            <div class="vehicle-card">
+                <h3>🏍 Bike</h3>
+                <h4>₹8/km</h4>
+                <p>Fast & Affordable</p>
+                <a href="bookride.html">Select</a>
+            </div>
+
+            <div class="vehicle-card">
+                <h3>🚗 Mini</h3>
+                <h4>₹12/km</h4>
+                <p>Comfortable Ride</p>
+                <a href="bookride.html">Select</a>
+            </div>
+
+            <div class="vehicle-card">
+                <h3>🚘 Sedan</h3>
+                <h4>₹15/km</h4>
+                <p>Best for Family</p>
+                <a href="bookride.html">Select</a>
+            </div>
+
+            <div class="vehicle-card">
+                <h3>🚙 SUV</h3>
+                <h4>₹20/km</h4>
+                <p>Premium Experience</p>
+                <a href="bookride.html">Select</a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Reviews -->
+
+    <section class="reviews">
+
+        <h2>What Customers Say</h2>
+
+        <div class="review-container">
+
+            <div class="review-card">
+                ⭐⭐⭐⭐⭐
+                <p>"Excellent service and quick booking."</p>
+                <h4>- Rahul</h4>
+            </div>
+
+            <div class="review-card">
+                ⭐⭐⭐⭐⭐
+                <p>"Affordable fares and friendly drivers."</p>
+                <h4>- Priya</h4>
+            </div>
+
+            <div class="review-card">
+                ⭐⭐⭐⭐⭐
+                <p>"Very easy to use and reliable."</p>
+                <h4>- Kiran</h4>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <h3>🚖 SmartRide</h3>
+
+        <p>Safe • Fast • Affordable</p>
+
+        <p>© 2026 SmartRide. All Rights Reserved.</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

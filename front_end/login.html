@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login - SmartRide</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="auth-container">
+
+    <div class="auth-card">
+
+        <h2>Welcome Back 👋</h2>
+        <p>Login to continue your journey</p>
+
+        <!-- LOGIN FORM -->
+        <form autocomplete="off">
+
+            <input type="email"
+                   id="email"
+                   placeholder="Email Address"
+                   autocomplete="off"
+                   required>
+
+            <input type="password"
+                   id="password"
+                   placeholder="Password"
+                   autocomplete="new-password"
+                   required>
+
+            <button type="button" onclick="loginUser()">
+                Login
+            </button>
+
+        </form>
+
+        <p>
+            Don't have an account?
+            <a href="register.html">Register</a>
+        </p>
+
+        <!-- MESSAGE FROM BACKEND -->
+        <div id="message"></div>
+
+    </div>
+
+</div>
+
+<!-- CONNECT JS -->
+<script src="script.js"></script>
+
+</body>
+</html>

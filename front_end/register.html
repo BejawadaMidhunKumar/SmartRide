@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Create Account - SmartRide</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="auth-container">
+
+    <div class="auth-card">
+
+        <h2>🚖 Create Account</h2>
+
+        <p class="subtitle">
+            Join SmartRide and start booking rides instantly.
+        </p>
+
+        <!-- REGISTER FORM -->
+        <form autocomplete="off">
+
+            <input type="text"
+                   id="name"
+                   placeholder="Full Name"
+                   required>
+
+            <input type="email"
+                   id="email"
+                   placeholder="Email Address"
+                   required>
+
+            <input type="tel"
+                   id="phone"
+                   placeholder="Phone Number"
+                   required>
+
+            <input type="password"
+                   id="password"
+                   placeholder="Password"
+                   required>
+
+            <input type="password"
+                   id="confirmPassword"
+                   placeholder="Confirm Password"
+                   required>
+
+            <button type="button" onclick="registerUser()">
+                Create Account
+            </button>
+
+        </form>
+
+        <!-- BACKEND MESSAGE -->
+        <div id="message"></div>
+
+        <div class="login-link">
+            Already have an account?
+            <a href="login.html">Login</a>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- CONNECT JS -->
+<script src="script.js"></script>
+
+</body>
+</html>

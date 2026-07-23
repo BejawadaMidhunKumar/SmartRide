@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Ride - SmartRide</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="ride-page">
+
+    <div class="ride-card">
+
+        <h1>🚖 Book Your Ride</h1>
+        <p>Fast • Safe • Affordable</p>
+
+        <!-- PICKUP -->
+        <input type="text"
+               id="pickup"
+               placeholder="Enter Pickup Location">
+
+        <!-- DESTINATION -->
+        <input type="text"
+               id="destination"
+               placeholder="Enter Destination">
+
+        <!-- VEHICLE -->
+        <select id="vehicle">
+            <option value="Bike">🏍 Bike</option>
+            <option value="Auto">🛺 Auto</option>
+            <option value="Hatchback">🚗 Hatchback</option>
+            <option value="Sedan">🚘 Sedan</option>
+            <option value="SUV">🚙 SUV</option>
+        </select>
+        <div style="display:flex; gap:10px; margin-top:10px;">
+
+    <button onclick="viewRides()"
+        style="padding:10px 15px; background:blue; color:white; border:none; border-radius:6px; cursor:pointer;">
+        📋 View Rides
+    </button>
+
+</div>
+
+<div id="result"></div>
+        <!-- CALCULATE BUTTON -->
+        <button type="button" onclick="calculateFare()">
+            Calculate Fare
+        </button>
+
+        <!-- RESULT -->
+        <div id="result"></div>
+
+    </div>
+
+</div>
+
+<!-- CONNECT SCRIPT -->
+<script src="script.js"></script>
+
+</body>
+</html>

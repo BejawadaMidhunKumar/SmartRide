@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<!-- saved from url=(0047)http://127.0.0.1:5500/front_end/index.html#home -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartRide - Book Your Ride</title>
+    <link rel="stylesheet" href="./SmartRide - Book Your Ride_files/style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">🚖 SmartRide</div>
+
+        <ul class="nav-links">
+          <li><a href="http://127.0.0.1:5500/front_end/index.html#home">Home</a></li>
+          <li><a href="http://127.0.0.1:5500/front_end/bookride.html">Book Ride</a></li>
+          <li><a href="http://127.0.0.1:5500/front_end/index.html#" onclick="viewRides()">Ride History</a></li>
+          <li><a href="http://127.0.0.1:5500/front_end/index.html#about">About</a></li>
+          <li><a href="http://127.0.0.1:5500/front_end/index.html#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-buttons">
+            <a href="http://127.0.0.1:5500/front_end/login.html" class="btn login-btn">Login</a>
+            <a href="http://127.0.0.1:5500/front_end/register.html" class="btn register-btn">Register</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-text">
+
+            <h1>
+                Book Your Ride <br>
+                Anytime,
+                <span>Anywhere</span>
+            </h1>
+
+            <p>
+                Fast, Safe and Affordable rides with professional drivers.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="http://127.0.0.1:5500/front_end/bookride.html" class="hero-btn">Book a Ride</a>
+
+                <button type="button" class="hero-btn-outline" onclick="viewRides()">
+                    📋 View Rides
+                </button>
+            </div>
+
+            <!-- Ride History Output -->
+            <div id="result" style="margin-top:20px;"></div>
+
+            <div class="stats">
+
+                <div>
+                    <h2>5000+</h2>
+                    <p>Happy Customers</p>
+                </div>
+
+                <div>
+                    <h2>1000+</h2>
+                    <p>Drivers</p>
+                </div>
+
+                <div>
+                    <h2>24/7</h2>
+                    <p>Support</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+            <img src="./SmartRide - Book Your Ride_files/744465.png" alt="Ride">
+        </div>
+
+    </section>
+
+    <!-- Features -->
+
+    <section class="features">
+
+        <div class="feature-card">
+            ⚡
+            <h3>Easy Booking</h3>
+            <p>Book your ride within seconds.</p>
+        </div>
+
+        <div class="feature-card">
+            💰
+            <h3>Affordable Price</h3>
+            <p>Best prices with no hidden charges.</p>
+        </div>
+
+        <div class="feature-card">
+            🛡
+            <h3>Safe Journey</h3>
+            <p>Verified drivers and secure rides.</p>
+        </div>
+
+        <div class="feature-card">
+            📍
+            <h3>Live Tracking</h3>
+            <p>Track your ride in real time.</p>
+        </div>
+
+    </section>
+
+    <!-- Vehicle Section -->
+
+    <section class="vehicles">
+
+        <h2>Choose Your Ride</h2>
+
+        <div class="vehicle-container">
+
+            <div class="vehicle-card">
+                <h3>🏍 Bike</h3>
+                <h4>₹8/km</h4>
+                <p>Fast &amp; Affordable</p>
+                <a href="http://127.0.0.1:5500/front_end/bookride.html">Select</a>
+            </div>
+
+            <div class="vehicle-card">
+                <h3>🚗 Mini</h3>
+                <h4>₹12/km</h4>
+                <p>Comfortable Ride</p>
+                <a href="http://127.0.0.1:5500/front_end/bookride.html">Select</a>
+            </div>
+
+            <div class="vehicle-card">
+                <h3>🚘 Sedan</h3>
+                <h4>₹15/km</h4>
+                <p>Best for Family</p>
+                <a href="http://127.0.0.1:5500/front_end/bookride.html">Select</a>
+            </div>
+
+            <div class="vehicle-card">
+                <h3>🚙 SUV</h3>
+                <h4>₹20/km</h4>
+                <p>Premium Experience</p>
+                <a href="http://127.0.0.1:5500/front_end/bookride.html">Select</a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Reviews -->
+
+    <section class="reviews">
+
+        <h2>What Customers Say</h2>
+
+        <div class="review-container">
+
+            <div class="review-card">
+                ⭐⭐⭐⭐⭐
+                <p>"Excellent service and quick booking."</p>
+                <h4>- Rahul</h4>
+            </div>
+
+            <div class="review-card">
+                ⭐⭐⭐⭐⭐
+                <p>"Affordable fares and friendly drivers."</p>
+                <h4>- Priya</h4>
+            </div>
+
+            <div class="review-card">
+                ⭐⭐⭐⭐⭐
+                <p>"Very easy to use and reliable."</p>
+                <h4>- Kiran</h4>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <h3>🚖 SmartRide</h3>
+
+        <p>Safe • Fast • Affordable</p>
+
+        <p>© 2026 SmartRide. All Rights Reserved.</p>
+
+    </footer>
+
+    <script src="./SmartRide - Book Your Ride_files/script.js.download"></script>
+
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>
